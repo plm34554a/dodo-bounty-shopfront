@@ -318,10 +318,12 @@ def draw():
     line(287, 618, 313, 618, 3, INK)
     line(300, 605, 300, 631, 3, INK)
     circle(326, 688, 6, GOLD)          # knob
-    # number plaque on the door itself, big and clear
+    # number plaque on the door itself, big and clear, gold-rimmed so
+    # the shop number pops against the red door at thumbnail size
     rrect(256, 642, 88, 40, 10, INK)
-    rrect(261, 647, 78, 30, 8, TEAL)
-    text("NO.9", 300, 654, 2.6, WHITE)
+    rrect(259, 645, 82, 34, 9, GOLD)
+    rrect(262, 648, 76, 28, 7, TEAL)
+    text("NO.9", 300, 652, 3.0, WHITE)
     # step + paw prints + spilled coins on the pavement
     rrect(248, 698, 104, 14, 6, (140, 128, 176))
     coin(120, 736, 16)
